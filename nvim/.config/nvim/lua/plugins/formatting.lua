@@ -34,6 +34,9 @@ return {
           "beautysh",
           stop_after_first = true,
         },
+        bash = {
+          "beautysh",
+        },
       },
       format_on_save = {
         timeout_ms = 500,

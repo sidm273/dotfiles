@@ -4,18 +4,43 @@ if [[ -f .env ]]; then
     set +a
 fi
 
-provider add ollama \
-	--name "Ollama Cloud" \
-	--type openai-compat \
-	--base-url "https://ollama.com/v1" \
-	--discover-models true \
-	--api-key "$OLLAMA_API_KEY"
 
-model add ollama/glm-5.3-flash
-model large ollama/gpt-oss:120b
+if [[ ! -v ZID_ECORP ]]; then
+    # In non-sandboxed env.
+    provider add ollama \
+        --name "Ollama Cloud" \
+        --type openai-compat \
+        --base-url "https://ollama.com/v1" \
+        --discover-models true \
+        --api-key "$OLLAMA_API_KEY"
+    provider add openai \
+        --discover-models true
+    model small openai/gpt-6-luna
+    model large openai/gpt-6.1-sol
+else
+    # Custom settings loaded in sandbox
+    if [[ -f zid_ecorp.crushrc ]]; then
+        source zid_ecorp.crushrc
+    fi
+    option default-providers false
+    option metrics false
+    export CRUSH_DISABLE_METRICS=1
+fi
 
 lsp add ty --command ty --args server --filetypes python
 lsp add ruff --command ruff --args server --filetypes python
 lsp add fish --command fish-lsp --args start --filetypes fish
+# https://github.com/r-brink/polars-mcp/issues/17
+mcp add polars-mcp \
+    --type stdio \
+    --command "uvx" \
+    --args "--with" \
+    --args "polars" \
+    --args "--with" \
+    --args "mcp<2" \
+    --args "polars-mcp"
 
+option attribution-trailer-style assisted-by
+option attribution-generated-with true
+permissions allow view ls
 # vim: set ft=bash: syntax=bash:
