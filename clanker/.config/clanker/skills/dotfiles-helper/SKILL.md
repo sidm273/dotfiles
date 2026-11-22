@@ -11,10 +11,7 @@ license: MIT
 metadata:
   author: Sid L
   scope: "~/dotfiles only"
-  tags:
-    - dotfiles
-    - linux
-    - sysadmin
+  tags: dotfiles, linux, sysadmin
 compatibility: Requires just, either stow/lnko or similar program in user's `PATH`.
 ---
 
