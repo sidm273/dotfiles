@@ -11,7 +11,8 @@ description: >
 - Always prefer shell scripts to be written in `fish`.
 - If user has not provided a location for the script, place them in the fish
   stow/lnko package: `fish/.local/bin/` for standalone executables on PATH, or
-  `fish/.config/fish/functions/` for autoloaded functions.
+  `fish/.config/fish/functions/` for autoloaded functions. Prefer autoloaded
+  functions unless standalone scripts are explicitly requested.
 
 ## Coding style
 
