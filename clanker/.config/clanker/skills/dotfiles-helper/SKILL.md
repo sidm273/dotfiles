@@ -1,8 +1,8 @@
 ---
 name: dotfiles-helper
 description: >
-    Repository-specific help for the user's ~/dotfiles checkout: lnko/stow
-    package linking, this repository's just recipes, its first-time setup, and
+    Repository-specific help for the user's ~/dotfiles: lnko/stow/symlink based
+    dotfile linking, this repository's just recipes, its first-time setup, and
     its XDG compliant layout. Trigger only when the task explicitly concerns ~/dotfiles
     or the current repository is confirmed to be ~/dotfiles. Do not use for
     general repository structure, other dotfiles repositories, or generic
@@ -12,7 +12,7 @@ metadata:
   author: Sid L
   scope: "~/dotfiles only"
   tags: dotfiles, linux, sysadmin
-compatibility: Requires just, either stow/lnko or similar program in user's `PATH`.
+compatibility: Requires just, either stow/lnko/symlink farm manager in user's `PATH`.
 ---
 
 # dotfiles-helper
@@ -33,6 +33,7 @@ compatibility: Requires just, either stow/lnko or similar program in user's `PAT
 - Use `--dry-run` option initially and explain the output to the user. Once, the
   command is marked correct and matches user's expectations, you can run the
   actual command.
+- Refer for [first time setup](./references/first-setup.md).
 
 ## Key locations
 
@@ -42,59 +43,6 @@ This repo is structured to be used with a symlink farm manager.
 - `docs/misc/scripts`: One off scripts.
 - Personal project repositories exist in `gh_repos` if it exists as a symlink.
 
-## Setup
-
-The bootstrap examples use Bash because fish may not be installed yet on a new
-machine.
-
-### First time setup (Manual download)
-
-Currently, this script is a rough draft. Hence, help the user with their
-specific setup and walk them through how a symlink farm manager works.
-
-```bash
-# Assuming you have downloaded the `dotfiles.tar.gz` to your `~/Downloads` directory.
-# Download and extract the source code.
-tar --extract --gzip --verbose --file ~/Downloads/dotfiles.tar.gz
-# go to the directory you extracted. or move the extracted
-# to the ~/dotfiles and cd into it.
-cd ~/dotfiles
-export PATH="$PATH:$HOME/dotfiles/docs/bin"
-# Replace package-name with a package directory from this repository.
-lnko link --target $HOME --dry-run --verbose nvim brew fish git package-name wezterm
-lnko status
-```
-
-### First time setup (Automated download)
-
-- Refer [Github Personal Access Token Setup](./references/github_pat_setup.md)
-
-```bash
-# DEMO script only. Needs to be modified for specific use case.
-# strict mode
-set -euo pipefail
-# Set github_username
-gh_uname="<your_github_username>"
-cd $HOME
-# The following will ask for PAT
-gh auth login --git-protocol https --hostname github.com
-# For clone
-gh repo clone "$gh_uname/dotfiles"
-# For pull uncomment the following.
-# cd ~/dotfiles
-# git pull origin main
-# For downloading releases
-gh release --repo "$gh_uname/dotfiles" list
-# To get the latest release tag name.
-tag_name=$(gh release list --repo "$gh_uname/dotfiles" \
-    --json tagName,isLatest \
-    --jq '.[] | select(.isLatest) | .tagName')
-mkdir binaries
-gh release --repo "$gh_uname/dotfiles" download "$tag_name" --dir ./binaries
-# Logout after usage.
-gh auth logout --user "$gh_uname"
-```
-
 ## Basic lnko usage
 
 ```bash
@@ -103,7 +51,7 @@ lnko --help
 lnko clean
 ```
 
-### Agent skills
+## Agent skills
 
 - Inform the user if the agent's default directory for preloading skills is not
   symlinked to this directory.
@@ -111,12 +59,11 @@ lnko clean
 
 ## Scripts
 
-All the key scripts are `just` recipes.
+All the key scripts are `just` recipes. If any command needs to be run more than
+once help user creating and documenting it as a just recipe using the relevant
+skills.
 
-If any command needs to be run more than once help user creating and documenting
-it as a just recipe using the relevant skills.
-
-### Post Setup
+## Post Setup
 
 - `docs/misc/justfile` contain additional post-setup recipes needed on newer
   machines, eg: build cache, merge resources etc. Each package has its own
