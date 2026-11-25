@@ -4,3 +4,5 @@ gh_repos
 # Used to ignore files in corporate environment
 *ZID_ECORP*
 *zid_ecorp*
+# any binary artifacts or large files.
+artifarts
