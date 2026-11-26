@@ -35,10 +35,17 @@ there tools for it?
 ```sh
 npx skills add https://github.com/github/awesome-copilot --skill automate-this
 npx skills add https://github.com/github/awesome-copilot --skill create-tldr-page
+# data analysis.
+npx skills add https://github.com/k-dense-ai/scientific-agent-skills --skill exploratory-data-analysis
 # see if data-viz is needed or marimo can handle it.
 npx skills add https://github.com/anthropics/knowledge-work-plugins --skill data-visualization
 # touch grass section.
+# docs handling
 npx skills add https://github.com/anthropics/skills --skill pdf
 npx skills add https://github.com/anthropics/skills --skill pptx
 npx skills add tristan-mcinnis/pptx-from-layouts-skill
+# maybe..maybe
+npx skills add https://github.com/tondevrel/scientific-agent-skills --skill xarray
+npx skills add https://github.com/hafley66/claude-research --skill tree-sitter-grammars
+npx skills add https://github.com/corruptmemory/claude-stuff --skill tree-sitter-grammar
 ```
