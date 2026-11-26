@@ -1,35 +1,32 @@
+# Notes
+# 1. all relative file paths resolve in crushrc's working directory.
+# 2. This is just bash.
+
 if [[ -f .env ]]; then
     set -a
     source .env
     set +a
 fi
 
+source_if() { if [[ -f $1 ]]; then source "$1"; fi; }
 
 if [[ ! -v ZID_ECORP ]]; then
     # In non-sandboxed env.
-    provider add ollama \
-        --name "Ollama Cloud" \
-        --type openai-compat \
-        --base-url "https://ollama.com/v1" \
-        --discover-models true \
-        --api-key "$OLLAMA_API_KEY"
-    provider add openai \
-        --discover-models true
-    model small openai/gpt-6-luna
-    model large openai/gpt-6.1-sol
+    source_if zdr_provider.sh
+    source_if subs_provider.sh
 else
     # Custom settings loaded in sandbox
-    if [[ -f zid_ecorp.crushrc ]]; then
-        source zid_ecorp.crushrc
-    fi
+    source_if zid_ecorp.sh
     option default-providers false
     option metrics false
-    export CRUSH_DISABLE_METRICS=1
 fi
 
+### LSP configurations ###
 lsp add ty --command ty --args server --filetypes python
 lsp add ruff --command ruff --args server --filetypes python
 lsp add fish --command fish-lsp --args start --filetypes fish
+
+### MCP configurations ###
 # https://github.com/r-brink/polars-mcp/issues/17
 mcp add polars-mcp \
     --type stdio \
@@ -42,5 +39,6 @@ mcp add polars-mcp \
 
 option attribution-trailer-style assisted-by
 option attribution-generated-with true
-permissions allow view ls
+### Tool permissions ###
+permissions allow view ls grep glob
 # vim: set ft=bash: syntax=bash:
