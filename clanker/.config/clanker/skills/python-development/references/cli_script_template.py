@@ -2,11 +2,11 @@
 # /// script
 # requires-python = ">=3.14"
 # dependencies = [
-#     "pydantic>=2",
-#     "cyclopts",
-#     "boltons",
-#     "rich",
-#     "plumbum",
+#   "pydantic>=2",
+#   "cyclopts",
+#   "boltons",
+#   "rich",
+#   "plumbum",
 # ]
 # ///
 """Minimal standalone script demonstrating Pydantic function validation."""
