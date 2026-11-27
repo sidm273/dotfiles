@@ -1,6 +1,8 @@
+#:schema https://raw.githubusercontent.com/rvben/rumdl/main/rumdl.schema.json
+
 [global]
 # "Wrap to 80 characters"
-line_length = 80
+line-length = 80
 flavor = "standard"
 
 # Headings: ATX-style only (# Heading), not Setext (underlines)
@@ -11,12 +13,14 @@ style = "atx"
 # It doesn't enforce a global marker style across all lists
 [MD004]
 style = "consistent"
+
 #
 [MD007]
 indent = 2  # Number of spaces per indentation level (default: 2)
 start-indented = false  # Allow first level lists to start indented (default: false)
 start-indent = 2  # Number of spaces for first level when start_indented is true (default: 2)
 style = "text-aligned"  # Indentation style: "text-aligned" (default) or "fixed" (default: "text-aligned")
+
 #
 [MD013]
 line-length = 80
@@ -60,6 +64,15 @@ style = "asterisk"
 # - MD023: Headings must start at beginning of line
 # - MD047: Files end with single newline
 
+[MD060]
+enabled = true
+style = "aligned"  # Options: "aligned", "aligned-no-space", "compact", "tight", "any"
+column-align = "auto"  # Options: "auto", "left", "center", "right"
+column-align-header = "auto"  # Override alignment for header row only
+column-align-body = "auto"  # Override alignment for body rows only
+loose-last-column = false  # Cap last column at header width when true
+aligned-delimiter = false  # Pad delimiter dashes to header widths under compact/tight
+pad-width = 1  # Spaces per side of a cell; unset keeps each style's own
 #############################
 # Sources
 # Google Markdown Style Guide Configuration
