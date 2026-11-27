@@ -6,6 +6,10 @@ add skill_name:
     # using openclaw is the only way it saves to ./skills/
     npx skills add --agent openclaw --copy --project {{ skill_name }}
 
-update:
+install:
     # Install from lockfile.
-    npx skills experimental_install --agent openclaw --copy --project
+    npx skills experimental_install --agent openclaw
+
+upgrade:
+    # update from lockfile
+    npx skills upgrade

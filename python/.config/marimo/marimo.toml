@@ -31,9 +31,6 @@ locale = "en-US"
 reference_highlighting = true
 theme = "dark"
 
-[experimental]
-external_agents = false
-
 [formatting]
 line_length = 79
 
