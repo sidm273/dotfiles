@@ -10,19 +10,29 @@ metadata:
   author: Sid L
 ---
 
+# Python Development
+
+## Mandatory
+
+- Generate fully typed, PEP8 compliant Python code.
+- **Docstrings are the single source of truth** for implementation details
+  specific to the code — read them for context, and write them with the same
+  intent when generating code.
+
 ## Code style
 
 - Style decisions and Code QA is enforced using Linters, Formatters and type
   checkers; which are run as a pre-commit hook. Reference project specific
-  `README.md` for instructions on how to run QA.
-- Generate fully typed, PEP8 compliant Python code which passes the QA.
+  instructions on how to run QA.
 - Never add linter or type-checker ignores. If it is a blocker, ask the user to
   add it manually and justify it's need.
-- Docstrings are the single source of truth for implementation details specific
-  to the code — read them for context, and write them with the same intent when
-  generating code. Use project default style for docstrings, and fallback to
-  numpy style docstrings. Try adding basic examples within docstrings.
+- Use project default style for docstrings, and fallback to numpy style
+  docstrings. Try adding basic examples within docstrings.
 - **ALL** regular expressions must use verbose mode with explanatory comments.
+
+## Typing
+
+- **Never** use `Any` or `Optional` to pass type checks.
 
 ## Context lookup order
 
@@ -47,7 +57,7 @@ The user will specify certain modes when interacting.
 
 - `snip`, `quick`: Indicates snippet mode. (Default)
 - `pair`: Indicates pair programming mode.
-- `scripts`: User wants a standalone script with PEP723 inline metadata.
+- `scripts`: See `references/python_scripts.md`.
 
 ### snippet mode
 
@@ -72,22 +82,6 @@ rich.pretty.install()
 rich.traceback.install(show_locals=True, suppress=[<framework_libs>])
 rich.inspect()
 ```
-
-### standalone script
-
-Use `references/cli_script_template.py` as a starting point for one-off scripts,
-CLI utilities, prototypes, or replacing a shell script with Python. Keep only
-the template dependencies the script actually uses. Prefer using the following
-libraries. **Only If the user explicitly requests** a zero-dependency script,
-remove external dependencies from both the metadata and code.
-
-- Use Cyclopts for CLI.
-- Pydantic `@validate_call` for function input validation.
-- `rich.print` for output.
-- Use Plumbum for shell or filesystem operations when needed.
-
-Standalone scripts use PEP 723 metadata and should be executable so they can run
-directly.
 
 ## Verification loop
 
