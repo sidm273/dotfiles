@@ -22,7 +22,7 @@ config.font_size = 16
 -- Shell related
 -- TODO: Update for new Powershell version.
 if wezterm.target_triple == "x86_64-pc-windows-msvc" then
-  config.default_prog = { "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe", "-NoLogo" }
+  config.default_prog = { "C:\\Program Files\\PowerShell\\7\\pwsh.exe", "-NoLogo" }
 end
 -- Finally, return the configuration to wezterm:
 return config
