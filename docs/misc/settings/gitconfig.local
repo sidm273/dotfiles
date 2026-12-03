@@ -1,0 +1,19 @@
+# Example machine specific config
+[user]
+    name = Your Name
+    email = your@email.example
+
+[core]
+    sshCommand = ssh
+
+[gpg]
+    format = ssh
+
+[gpg "ssh"]
+    program = ssh-keygen
+
+[user]
+    signingKey = ~/.ssh/id_ed25519.pub
+
+[commit]
+    gpgSign = true
