@@ -33,8 +33,9 @@ following.
 set -euo pipefail
 # Set your corporate remote url here.
 ecorp_remote="ecorp.forge.com"
-git remote --verbose --tags add zid_ecorp "git@$ecorp_remote.git"
+git remote --verbose add --tags zid_ecorp "git@$ecorp_remote:<username>/dotfiles.git"
 git remote set-url --push origin no-pushing
+git push zid_ecorp
 ```
 
 ### Why Lnko?

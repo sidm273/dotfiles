@@ -1,3 +1,3 @@
-if ( -e "$HOME/.cshrc" ) then
-    source "$HOME/.cshrc"
+if ( -e "$HOME/.cshrc.private" ) then
+    source "$HOME/.cshrc.private"
 endif
