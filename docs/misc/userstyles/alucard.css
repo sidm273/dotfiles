@@ -13,4 +13,16 @@
   --cyan: #036a96;
   --purple: #644ac9;
   --pink: #a3144d;
+  /* Alucard UI specific colors */
+  --ui-floating-interactive: #efeddc;
+  --ui-bg-lighter: #ece9df;
+  --ui-bg-light: #dedccf;
+  --ui-bg-dark: #ceccc0;
+  --ui-bg-darker: #bcbab3;
+  /* Functional colors */
+  --func-red: #de5735;
+  --func-orange: #a39514;
+  --func-green: #089108;
+  --func-cyan: #0081d6;
+  --func-purple: #815cd6;
 }

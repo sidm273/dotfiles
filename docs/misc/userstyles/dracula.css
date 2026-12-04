@@ -1,5 +1,5 @@
 :root {
-  /* Dracula */
+  /* Dracula core colors */
   --background: #282a36;
   --background-dark: #21222c;
   --current-line: #6272a4;
@@ -13,4 +13,16 @@
   --cyan: #8be9fd;
   --purple: #bd93f9;
   --pink: #ff79c6;
+  /* Dracula UI specific colors */
+  --ui-floating-interactive: #343746;
+  --ui-bg-lighter: #424450;
+  --ui-bg-light: #343746;
+  --ui-bg-dark: #21222c;
+  --ui-bg-darker: #191a21;
+  /* Functional colors */
+  --func-red: #de5735;
+  --func-orange: #a39514;
+  --func-green: #089108;
+  --func-cyan: #0081d6;
+  --func-purple: #815cd6;
 }
