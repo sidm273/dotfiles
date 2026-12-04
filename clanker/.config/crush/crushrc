@@ -17,6 +17,8 @@ if [[ ! -v ZID_ECORP ]]; then
 else
     # Custom settings loaded in sandbox
     source_if zid_ecorp.sh
+    # optional path where setting can exist.
+    source_if $ZID_ECORP/crush/zid_ecorp.sh
     option default-providers false
     option metrics false
 fi
