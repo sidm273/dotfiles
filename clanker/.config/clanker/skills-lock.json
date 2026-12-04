@@ -33,8 +33,8 @@
       "sourceType": "github"
     },
     "dotfiles-helper": {
-      "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
-      "computedHash": "8843bee5fab19d2b343a101c4fe45503391f677ec1b6a7b4a74fb100671249ac",
+      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "computedHash": "cf8ee291898dc4e5b6941926357acb9dff55c0fb34648fc9a95c69db6cb4de4d",
       "installMode": "copy",
       "skillPath": "clanker/.config/clanker/skills/dotfiles-helper/SKILL.md",
       "source": "sidm273/dotfiles",
@@ -49,15 +49,15 @@
       "sourceType": "github"
     },
     "fish-scripting": {
-      "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
-      "computedHash": "7a2786687b38fb01c5885d715add8bf3782473c739a77898e3eddbf6776a02b8",
+      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "computedHash": "14fd447d8ea03607c72c5678f16e3e29e896a2dd420dfddd5e721b2889a6ea38",
       "installMode": "copy",
       "skillPath": "clanker/.config/clanker/skills/fish-scripting/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
     "great-tables": {
-      "computedHash": "ddfc748cecf70280694de03d188b3160c1422ce6d748156b36ee62ce6cd75bea",
+      "computedHash": "fc8d932659c6a99f9de4eed22f2828214484019ba6a8b2db58f8940ac596d3f6",
       "installMode": "copy",
       "skillPath": "SKILL.md",
       "source": "https://posit-dev.github.io/great-tables/skill.md",
@@ -113,8 +113,8 @@
       "sourceType": "github"
     },
     "nvim-scripting": {
-      "commit": "b1d93a385f6bc3d316a84fca63eba0bf873f1d50",
-      "computedHash": "7adcdf763935fc9661f4b47c80902c94c850e31e5c743a9262fc893bfc8c3cac",
+      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "computedHash": "2906bd83f6c875befa17bd048052c325f249682132aa993e9a13d4e3d4c5f632",
       "installMode": "copy",
       "skillPath": "clanker/.config/clanker/skills/nvim-scripting/SKILL.md",
       "source": "sidm273/dotfiles",
@@ -153,8 +153,8 @@
       "sourceType": "github"
     },
     "python-development": {
-      "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
-      "computedHash": "41dc4d7284ef5da6579802faa39b1443fca6e802ddcdbf8d0f969ec8d62641e7",
+      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "computedHash": "a5314cdfeac9e089eb3608964b3a7fc1cd9b0f7862721b185c0a4b6af312014f",
       "installMode": "copy",
       "skillPath": "clanker/.config/clanker/skills/python-development/SKILL.md",
       "source": "sidm273/dotfiles",
