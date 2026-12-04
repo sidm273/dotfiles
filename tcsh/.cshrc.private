@@ -1,7 +1,12 @@
 #!/bin/csh
 # This file is a monkeypatch to make $XDG specification
 # work for csh/tcsh
+#
+# I fucking hate shell scripts and tcsh/csh even more.
+# Here are some resources you can refer to for why it sucks!
 # http://harmful.cat-v.org/software/csh
+# https://www.faqs.org/faqs/unix-faq/shell/csh-whynot/
+#
 # idiom: if the file exists then source it.
 # if ( -e <filepath>) source <filepath>
 # XDG Specification.
