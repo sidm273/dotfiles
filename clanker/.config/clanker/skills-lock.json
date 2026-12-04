@@ -1,173 +1,181 @@
 {
-  "version": 2,
   "skills": {
     "add-molab-badge": {
-      "source": "marimo-team/skills",
       "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
-      "sourceType": "github",
-      "skillPath": "skills/add-molab-badge/SKILL.md",
       "computedHash": "0954bf89f3bc900ea92ed56ffe24aa88e191e4814f6fa366953858e7ace22c13",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/add-molab-badge/SKILL.md",
+      "source": "marimo-team/skills",
+      "sourceType": "github"
     },
     "anywidget-generator": {
-      "source": "marimo-team/skills",
       "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
-      "sourceType": "github",
-      "skillPath": "skills/anywidget/SKILL.md",
       "computedHash": "b9336efade86f0fd809a2f1162e997926b4514dd80d3b82c644d6d9830141075",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/anywidget/SKILL.md",
+      "source": "marimo-team/skills",
+      "sourceType": "github"
     },
     "ast-grep": {
-      "source": "ast-grep/agent-skill",
       "commit": "0613dc7f82bbfb3b557380b54726b92f73358460",
-      "sourceType": "github",
-      "skillPath": "ast-grep/skills/ast-grep/SKILL.md",
       "computedHash": "66228b33a8e8327e2f3eeef8b7c9135bfd0e9ed11990529b0f1cef4d8fc7bf55",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "ast-grep/skills/ast-grep/SKILL.md",
+      "source": "ast-grep/agent-skill",
+      "sourceType": "github"
     },
     "ast-grep-outline": {
-      "source": "ast-grep/agent-skill",
       "commit": "0613dc7f82bbfb3b557380b54726b92f73358460",
-      "sourceType": "github",
-      "skillPath": "ast-grep/skills/outline/SKILL.md",
       "computedHash": "240558dce6653c89adda273a3de85337fcd50e9408fb48880f85908b49ffbc32",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "ast-grep/skills/outline/SKILL.md",
+      "source": "ast-grep/agent-skill",
+      "sourceType": "github"
     },
     "dotfiles-helper": {
-      "source": "sidm273/dotfiles",
       "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
-      "sourceType": "github",
-      "skillPath": "clanker/.config/clanker/skills/dotfiles-helper/SKILL.md",
       "computedHash": "8843bee5fab19d2b343a101c4fe45503391f677ec1b6a7b4a74fb100671249ac",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/dotfiles-helper/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
     },
     "find-skills": {
-      "source": "vercel-labs/skills",
       "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
-      "sourceType": "github",
-      "skillPath": "skills/find-skills/SKILL.md",
       "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
     },
     "fish-scripting": {
-      "source": "sidm273/dotfiles",
       "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
-      "sourceType": "github",
-      "skillPath": "clanker/.config/clanker/skills/fish-scripting/SKILL.md",
       "computedHash": "7a2786687b38fb01c5885d715add8bf3782473c739a77898e3eddbf6776a02b8",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/fish-scripting/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
     },
     "great-tables": {
-      "source": "https://posit-dev.github.io/great-tables/skill.md",
-      "sourceUrl": "https://posit-dev.github.io/great-tables/skill.md",
-      "sourceType": "download",
-      "skillPath": "SKILL.md",
       "computedHash": "ddfc748cecf70280694de03d188b3160c1422ce6d748156b36ee62ce6cd75bea",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "https://posit-dev.github.io/great-tables/skill.md",
+      "sourceType": "download",
+      "sourceUrl": "https://posit-dev.github.io/great-tables/skill.md"
+    },
+    "grilling": {
+      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "computedHash": "5608a6cbbf145a997038ac91b7473dce184ad005777e6f9141e8bbe074f297dc",
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/grilling/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
     },
     "jupyter-to-marimo": {
-      "source": "marimo-team/skills",
       "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
-      "sourceType": "github",
-      "skillPath": "skills/jupyter-to-marimo/SKILL.md",
       "computedHash": "73fc4a1de453b2afb343fcc514b16bd371d050ef5715406ee263a2290c8fd353",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/jupyter-to-marimo/SKILL.md",
+      "source": "marimo-team/skills",
+      "sourceType": "github"
     },
     "just": {
-      "source": "casey/just",
       "commit": "62784c2a6e169b8ca5f32bd69d5cfeb1d6b5e1fe",
-      "sourceType": "github",
-      "skillPath": "skills/just/SKILL.md",
       "computedHash": "4cf393427fec12f1811cf8ab29bd7ba4b6a376f6c1da1f6cbd68b04f03f395b6",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/just/SKILL.md",
+      "source": "casey/just",
+      "sourceType": "github"
     },
     "marimo-batch": {
-      "source": "marimo-team/skills",
       "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
-      "sourceType": "github",
-      "skillPath": "skills/marimo-batch/SKILL.md",
       "computedHash": "ed80afb5402acf387754961ea74b34760ecbb1e252082e7aa44057106bd58311",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/marimo-batch/SKILL.md",
+      "source": "marimo-team/skills",
+      "sourceType": "github"
     },
     "marimo-notebook": {
-      "source": "marimo-team/skills",
       "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
-      "sourceType": "github",
-      "skillPath": "skills/marimo-notebook/SKILL.md",
       "computedHash": "98100c34dde8ed5f5400bd8183d2401d41877ed43ab7a7e4faa798511ca6f44d",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/marimo-notebook/SKILL.md",
+      "source": "marimo-team/skills",
+      "sourceType": "github"
     },
     "marimo-pair": {
-      "source": "marimo-team/marimo-pair",
       "commit": "2dfdaf9514e075b86d143856576b4676b7130b14",
-      "sourceType": "github",
-      "skillPath": "skills/marimo-pair/SKILL.md",
       "computedHash": "207305c4b5c2b736200f60e57d0dede43c1785a577264c467d590559543d9a45",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/marimo-pair/SKILL.md",
+      "source": "marimo-team/marimo-pair",
+      "sourceType": "github"
     },
     "nvim-scripting": {
-      "source": "sidm273/dotfiles",
       "commit": "b1d93a385f6bc3d316a84fca63eba0bf873f1d50",
-      "sourceType": "github",
-      "skillPath": "clanker/.config/clanker/skills/nvim-scripting/SKILL.md",
       "computedHash": "7adcdf763935fc9661f4b47c80902c94c850e31e5c743a9262fc893bfc8c3cac",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/nvim-scripting/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
     },
     "polars": {
-      "source": "polars-inc/skills",
       "commit": "7d58a5df7829aa784d4ebb3fa9360aadc95ca0db",
-      "sourceType": "github",
-      "skillPath": "skills/polars/SKILL.md",
       "computedHash": "8289ec4cd5dc98f2efb4674e22e93f62dfebaa5e3f2d814f8533ec7b112013ee",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/polars/SKILL.md",
+      "source": "polars-inc/skills",
+      "sourceType": "github"
     },
     "ponytail": {
-      "source": "sidm273/dotfiles",
       "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
-      "sourceType": "github",
-      "skillPath": "clanker/.config/clanker/skills/ponytail/SKILL.md",
       "computedHash": "b0cbd1f1e0b957030c3a5943ba2dd3e1a0e6bd56efd065727932751722e9149d",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/ponytail/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
     },
     "pydantic": {
-      "source": "pydantic/skills",
       "commit": "98f591c0886eb11df0bdd57804419e11439efc93",
-      "sourceType": "github",
-      "skillPath": "skills/pydantic/SKILL.md",
       "computedHash": "434540e43897b5ad8db567d7a77bd71ec0522e10134aaa23941050ca7ff7e1e7",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/pydantic/SKILL.md",
+      "source": "pydantic/skills",
+      "sourceType": "github"
     },
     "pyparsing": {
-      "source": "sidm273/dotfiles",
       "commit": "b1d93a385f6bc3d316a84fca63eba0bf873f1d50",
-      "sourceType": "github",
-      "skillPath": "clanker/.config/clanker/skills/pyparsing/SKILL.md",
       "computedHash": "f92455f8ee40ae6fe6253825f0886417064f59d7cf1bb83873a6db15f81ffc07",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/pyparsing/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
     },
     "python-development": {
-      "source": "sidm273/dotfiles",
       "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
-      "sourceType": "github",
-      "skillPath": "clanker/.config/clanker/skills/python-development/SKILL.md",
       "computedHash": "41dc4d7284ef5da6579802faa39b1443fca6e802ddcdbf8d0f969ec8d62641e7",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/python-development/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
     },
     "retro-marimo-pair": {
-      "source": "marimo-team/marimo-pair",
       "commit": "2dfdaf9514e075b86d143856576b4676b7130b14",
-      "sourceType": "github",
-      "skillPath": "skills/retro-marimo-pair/SKILL.md",
       "computedHash": "e3cf49351a42f71bc054b8cfbdcf06ae1ded5bf89d70bab49b81229e4cd7654e",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/retro-marimo-pair/SKILL.md",
+      "source": "marimo-team/marimo-pair",
+      "sourceType": "github"
     },
     "wasm-compatibility": {
-      "source": "marimo-team/skills",
       "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
-      "sourceType": "github",
-      "skillPath": "skills/wasm-compatibility/SKILL.md",
       "computedHash": "cefcb81a1124aa1acd935d1268072526b8f0bb84ec21508472573f69ca80e1f0",
-      "installMode": "copy"
+      "installMode": "copy",
+      "skillPath": "skills/wasm-compatibility/SKILL.md",
+      "source": "marimo-team/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
