@@ -33,16 +33,14 @@ following.
 set -euo pipefail
 # Set your corporate remote url here.
 ecorp_remote="ecorp.forge.com"
-git remote --verbose add --tags zid_ecorp "git@$ecorp_remote:<username>/dotfiles.git"
+username="turdle"
+git remote --verbose add --tags zid_ecorp "git@$ecorp_remote:$username/dotfiles.git"
 git remote set-url --push origin no-pushing
 git push zid_ecorp
 ```
 
 ### Why Lnko?
 
-lnko is a minimal stow alternative written in Lua and tiny enough to have a
-standalone binary which can be vendored. Currently, it has issues with
-symlinking on Windows. Eventually, I will either replace it with a minimal
-shell/python script or get windows support working.
-
-TODO: Consider splitting the current skill into multiple sub skills and scripts?
+lnko is a minimal stow alternative written in Lua and tiny. Eventually, I will
+either replace it with a minimal shell/python script or get windows support
+working. <https://github.com/Owloops/lnko/issues/6>

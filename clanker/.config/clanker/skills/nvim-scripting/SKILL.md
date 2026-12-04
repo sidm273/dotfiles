@@ -5,6 +5,11 @@ description: >
   language-agnostic features, lazy.nvim as package manager, MiniMax as
   reference config. Use when writing or reviewing Neovim config, keymaps, or
   plugin setup.
+license: MIT
+metadata:
+  author: Sid L
+  tags: neovim, nvim, vim
+compatibility: Requires nvim in user's `PATH`.
 ---
 
 # Nvim Scripting

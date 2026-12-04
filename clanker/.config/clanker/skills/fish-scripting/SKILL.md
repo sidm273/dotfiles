@@ -4,6 +4,11 @@ description: >
     Conventions for writing shell scripts and functions in this environment.
     Fish over other shells, long-form options, preferred CLI tools, and syntax
     verification. Use whenever writing or modifying shell scripts.
+license: MIT
+metadata:
+  author: Sid L
+  tags: fish, shell, scripting
+compatibility: Requires fish shell in user's `PATH`.
 ---
 
 # Fish Scripting

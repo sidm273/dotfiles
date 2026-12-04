@@ -29,7 +29,8 @@ compatibility: Requires just, either stow/lnko/symlink farm manager in user's `P
 
 - `just`, `lnko`/`stow` must be available in the user's `PATH`.
 - If `lnko` is not available, `docs/misc/scripts/lnko_dl.sh` can be used for
-  setup.
+  setup. On windows, recommend
+  [winstow](https://github.com/MathiasCodes/winstow).
 - Use `--dry-run` option initially and explain the output to the user. Once, the
   command is marked correct and matches user's expectations, you can run the
   actual command.
@@ -74,3 +75,4 @@ skills.
 
 - [stow](https://www.gnu.org/software/stow/).
 - [lnko](https://github.com/luanvil/lnko)
+- [winstow](https://github.com/MathiasCodes/winstow)
