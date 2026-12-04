@@ -17,21 +17,37 @@ desc = "Chmod on selected files"
 on = ["g", "d"]
 run = "cd $ZID_DOT"
 desc = "cd to $ZID_DOT"
+for = "unix"
+
+[[mgr.prepend_keymap]]  # TODO: Testing
+on = ["g", "d"]
+run = "cd %ZID_DOT%"
+desc = "cd to $ZID_DOT"
+for = "windows"
 
 [[mgr.prepend_keymap]]
 on = ["g", "e"]
 run = "cd $ZID_ECORP"
 desc = "cd to $ZID_ECORP"
+for = "unix"
+
+[[mgr.prepend_keymap]]  # TODO: Testing
+on = ["g", "e"]
+run = "cd %ZID_ECORP%"
+desc = "cd to $ZID_ECORP"
+for = "windows"
 
 [[mgr.prepend_keymap]]
 on = ["g", "o"]
 run = "cd $ZID_OFILES"
 desc = "cd to $ZID_OFILES"
+for = "unix"
 
 [[mgr.prepend_keymap]]
 on = ["g", "p"]
 run = "cd $ZID_EFILES"
 desc = "cd to $ZID_EFILES"
+for = "unix"
 
 [[mgr.prepend_keymap]]
 on = ["g", "r"]
