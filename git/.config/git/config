@@ -36,10 +36,6 @@
 [merge]
     conflictStyle = diff3
 
-; Force GitHub to use SSH
-[url "git@github.com:"]
-    insteadOf = https://github.com/ # Convert HTTPS GitHub URLs to SSH automatically
-
 [log]
     date = human
 
