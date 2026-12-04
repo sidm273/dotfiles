@@ -1,0 +1,27 @@
+:root {
+  /* Dracula core colors */
+  --background: hsl(231, 15%, 18%);
+  --current-line: hsl(225, 27%, 51%);
+  --selection: hsl(232, 14%, 31%);
+  --foreground: hsl(60, 30%, 96%);
+  --comment: hsl(225, 27%, 51%);
+  --red: hsl(0, 100%, 67%);
+  --orange: hsl(31, 100%, 71%);
+  --yellow: hsl(65, 92%, 76%);
+  --green: hsl(135, 94%, 65%);
+  --cyan: hsl(191, 97%, 77%);
+  --purple: hsl(265, 89%, 78%);
+  --pink: hsl(326, 100%, 74%);
+  /* UI Colors */
+  --ui-floating-interactive: hsl(230, 15%, 24%);
+  --ui-bg-lighter: hsl(231, 10%, 29%);
+  --ui-bg-light: hsl(230, 15%, 24%);
+  --ui-bg-dark: hsl(235, 14%, 15%);
+  --ui-bg-darker: hsl(232, 14%, 11%);
+  /* Functional Colors */
+  --func-red: hsl(12, 71%, 54%);
+  --func-orange: hsl(54, 78%, 36%);
+  --func-green: hsl(120, 90%, 30%);
+  --func-cyan: hsl(204, 100%, 42%);
+  --func-purple: hsl(258, 61%, 60%);
+}
