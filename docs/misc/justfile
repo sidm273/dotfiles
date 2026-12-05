@@ -52,3 +52,8 @@ binaries:
     ln --symbolic --force ~/.local/bin/fish ~/.local/bin/fish_indent
     mkdir --parents ~/.terminfo/s
     cp ~/.local/bin/.st-appdir/share/terminfo/s/st-256color ~/.terminfo/s/st-256color
+
+# Download from the specified eget file.
+dl type="main":
+    echo "Downloading from {{ type }}.toml"
+    set --export EGET_CONFIG eget/{{ type }}.toml && eget --download-all
