@@ -20,15 +20,10 @@ asset_filters = ["linux", "x86_64", "musl"]
 verify_sha256 = "2e64c7654906f0df82218fcc73cbdded2e41f37961f5be3e876e708bdf42e367"
 
 ["duckdb/duckdb"]
-version = "v2.0.0"
-verify_sha256 = "c6507206baf7793c6013dbd82368469a45f20dc0e17a6f92f204602f652ed2bc"
-asset_filters = [
-  "cli",
-  "amd64",
-  "linux",
-  "gz",
-  "^musl"
-]  # this needs glibc, the musl version is linked to libmusl and won't work on glibc distros.
+# https://github.com/duckdb/duckdb/releases/latest
+version = "v2.0.1"
+verify_sha256 = "b676268be4d39e4e41a904442c9796c9914e645cc085c7505f048f2c992b5eca"
+asset_filters = ["cli", "amd64", "linux", "gz", "^musl"]  # this needs glibc, the musl version is linked to libmusl and won't work on glibc distros.
 
 ["sharkdp/bat"]
 version = "v0.26.1"
@@ -71,9 +66,10 @@ asset_filters = ["Linux", "x86_64", "tar.gz", "^.json"]
 verify_sha256 = "d842e06d93dbed90af48cb8dd10698db6f22e331fc40346bb37bbc753109edc2"
 
 ["charmbracelet/crush"]
-version = "v0.101.0"
+# https://github.com/charmbracelet/crush/releases/latest
+version = "v0.105.0"
 asset_filters = ["Linux", "x86_64", "tar.gz", "^.json"]
-verify_sha256 = "cf234948e3d7c5236d18a048a38f25a7df9ca24ba0b8fdaa525d45c5f705f99a"
+verify_sha256 = "6ead7a88f2e947213ce80e4cbd3fe39bfabf30de28c1244d81ac05bd38f2e1ad"
 
 ["luanvil/lnko"]
 version = "v0.6.0"
