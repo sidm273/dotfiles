@@ -8,5 +8,5 @@ XDG_PICTURES_DIR="$HOME/downloads"
 XDG_VIDEOS_DIR="$HOME/downloads"
 # The following are never used and can be /var/empty
 # however, some apps might silently fail without them.
-XDG_TEMPLATES_DIR="$HOME/downloads"
+XDG_TEMPLATES_DIR="$HOME/downloads/templates"
 XDG_PUBLICSHARE_DIR="$HOME/downloads/public"

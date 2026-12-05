@@ -3,20 +3,22 @@ set shell := ["fish", "-c"]
 default:
     just --choose
 
-settings:
-    #!/bin/sh bash
-    mkdir $HOME/Desktop/
-    mkdir --parents $HOME/downloads/public
-    cp settings/user-dirs.dirs ~/.config/user-dirs.dirs
+# Create user-dirs and init settings
+user-dirs:
+    #!/usr/bin/env fish
+    mkdir "$HOME/Desktop"
+    mkdir --parents "$HOME/downloads/public"
+    mkdir --parents "$HOME/downloads/templates"
+    cp settings/user-dirs.dirs "$XDG_CONFIG_HOME/user-dirs.dirs"
 
+# Use custom theme for bat.
 bat:
-    # Use custom theme for bat.
     bat cache --clear && bat cache --build && bat --list-themes
 
 comp_dir := "~/dotfiles/fish/.config/fish/completions"
 
+# Generate shell completions for various tools.
 completions: && lnko_fish
-    # Generate shell completions for various tools.
     bat --completion fish > {{ comp_dir }}/bat.fish
     delta --generate-completion fish > {{ comp_dir }}/delta.fish
     fd --gen-completions fish > {{ comp_dir }}/fd.fish
@@ -32,21 +34,21 @@ completions: && lnko_fish
 lnko_fish:
     cd ~/dotfiles && lnko unlink fish && lnko link fish && lnko status
 
+# Refresh font cache and verify.
 fonts:
-    # Refresh font cache and verify.
     fc-cache --verbose --really-force && fc-list | rg "JetBrainsMono NFM"
 
+# Basic tests to debug terminal capabilities.
 debug_terminal:
-    # Basic tests to debug terminal capabilities.
     scripts/debug_terminal_glyphs
     scripts/debug_terminal_truecolor
 
+# Refresh mandb
 man:
-    # Refresh mandb
     mandb --create --user-db
 
+# Setup other binaries.
 binaries:
-    # Setup other binaries.
     ln --symbolic --force ~/.local/bin/fish ~/.local/bin/fish_indent
     mkdir --parents ~/.terminfo/s
     cp ~/.local/bin/.st-appdir/share/terminfo/s/st-256color ~/.terminfo/s/st-256color
