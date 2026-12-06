@@ -20,7 +20,7 @@ asset_filters = ["linux", "x86_64", "musl"]
 verify_sha256 = "2e64c7654906f0df82218fcc73cbdded2e41f37961f5be3e876e708bdf42e367"
 
 ["duckdb/duckdb"]
-# https://github.com/duckdb/duckdb/releases/latest
+release_url = "https://github.com/duckdb/duckdb/releases/latest"
 version = "v2.0.1"
 verify_sha256 = "b676268be4d39e4e41a904442c9796c9914e645cc085c7505f048f2c992b5eca"
 asset_filters = ["cli", "amd64", "linux", "gz", "^musl"]  # this needs glibc, the musl version is linked to libmusl and won't work on glibc distros.
@@ -66,12 +66,13 @@ asset_filters = ["Linux", "x86_64", "tar.gz", "^.json"]
 verify_sha256 = "d842e06d93dbed90af48cb8dd10698db6f22e331fc40346bb37bbc753109edc2"
 
 ["charmbracelet/crush"]
-# https://github.com/charmbracelet/crush/releases/latest
+release_url = "https://github.com/charmbracelet/crush/releases/latest"
 version = "v0.105.0"
 asset_filters = ["Linux", "x86_64", "tar.gz", "^.json"]
 verify_sha256 = "6ead7a88f2e947213ce80e4cbd3fe39bfabf30de28c1244d81ac05bd38f2e1ad"
 
-["luanvil/lnko"]
+["Owloops/lnko"]
+release_url = "https://github.com/Owloops/lnko/releases/latest"
 version = "v0.6.0"
 asset_filters = ["linux", "x86_64"]
 verify_sha256 = "e5f95579b81ca4be9f8e1a2485da9ef860ec46c55fae158e5ee68b21a4fee9ab"
@@ -82,9 +83,10 @@ asset_filters = ["linux", "x86_64", "musl"]
 verify_sha256 = "f334047479241f7c8b48d091f4e814dcc798a51a74dfd04ee63cbf67e8c921ba"
 
 ["neovim/neovim-releases"]
-version = "v0.12.5"
+release_url = "https://github.com/neovim/neovim-releases/releases/latest"
+version = "v0.12.7"
 asset_filters = ["x86_64", ".appimage", "^puc"]
-verify_sha256 = "99da38db21d914c0ce8dfaba1cf037277849c1be7defe38fcd0d333849d69fa3"
+verify_sha256 = "01bf8ba328cbb65d688e65b99eadf9deefbb345f0096ca285c1772ed6d057426"
 
 ["ouch-org/ouch"]
 version = "0.8.3"
@@ -180,3 +182,9 @@ verify_sha256 = "61fb26dabc4f0cf1d050fc6c67d40e43e4fae2994af21ebc1e050b233bf2b5e
 version = "0.5.10"
 asset_filters = ["musl", "x86_64", "linux", "tar.gz"]
 verify_sha256 = "c70a639cb98c90feafa213c23fb487644af73c906c5a6cee757403090f253c30"
+
+["getzola/zola"]
+release_url = "https://github.com/getzola/zola/releases/latest"
+version = "0.23.6"
+asset_filters = ["musl", "x86_64", "linux", "tar.gz"]
+verify_sha256 = "7d77a4220a4f699cba2fc0e0c7859f780e887e269159ad4fab90e11ea16c906f"
