@@ -1,5 +1,11 @@
 #!/bin/sh
-# Description: download -> verify -> install binary.
+######
+# Description: Bootstrap lnko (symlink manager) on Linux x86_64.
+# This script does the following.
+# 1. Download a pinned release. (using curl)
+# 2. Verify its SHA-256 against checksum.sha256.
+# 3. Install to ~/.local/bin.
+######
 # Exit on unhandled command failures and unset variable expansions.
 set -o errexit -o nounset
 # Resolve script dir path for checksum validation.
@@ -9,17 +15,19 @@ download_dir=$(mktemp -d)
 trap 'rm --recursive --force -- "$download_dir"' EXIT
 # binary specific info.
 program="lnko"
-binary="$program-linux_x86_64"
+platform="linux"
+arch="x86_64"
+binary="${program}-${platform}_${arch}"
 repo="Owloops/lnko"
 version="v0.6.0"
 install_dir="${HOME}/.local/bin"
-checksum_path="$script_dir/checksum.sha256"
+checksum_path="${script_dir}/checksum.sha256"
 
 mkdir -p "$install_dir"
 # gh release download "$version" --repo "$repo" --pattern "$binary" --dir "$download_dir"
 curl --fail --silent --show-error --location --output "$download_dir/$binary" "https://github.com/$repo/releases/download/$version/$binary"
 
-(cd "$download_dir" && sha256sum --check "$checksum_path") || {
+(cd "$download_dir" && sha256sum --check --ignore-missing "$checksum_path") || {
     echo "ERROR: SHA-256 verification failed." >&2
     exit 1
 }
