@@ -44,3 +44,22 @@ git push zid_ecorp
 lnko is a minimal stow alternative written in Lua and tiny. Eventually, I will
 either replace it with a minimal shell/python script or get windows support
 working. <https://github.com/Owloops/lnko/issues/6>
+
+## Inbox
+
+### Neovim download flow
+
+TODO: Update steps.
+
+```sh
+# download the binary
+wget https://github.com/neovim/neovim-releases/releases/tag/v0.12.7
+# update checksum
+# check the checksum
+# copy nvim to artifarts and ~/.local/bin
+# update plugins
+nvim --headless "+Lazy! sync" +qa
+# copy plugins for deployment
+cp $XDG_DATA_HOME/nvim/lazy artifarts/nvim/
+# bump the version in nvim/.config/nvim/lua/debug/version.lua
+```
