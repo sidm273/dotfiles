@@ -1,0 +1,26 @@
+{
+  "Insert code block": {
+    "prefix": "codeblock",
+    "body": ["```${1:language}", "$0", "```"],
+    "description": "Insert fenced code block"
+  },
+  "Agent Skill Metadata": {
+    "prefix": "skillmeta",
+    "body": [
+      "---",
+      "name: ${1:skill-name}",
+      "description: >",
+      "  ${2:Describe what the skill does and when to use it.}",
+      "license: ${3:MIT}",
+      "metadata:",
+      "  author: ${4:author}",
+      "  version: \"${5:0.0.1}\"",
+      "---",
+      "",
+      "# ${6:Skill title}",
+      "",
+      "$0"
+    ],
+    "description": "Agent Skill YAML frontmatter"
+  }
+}
