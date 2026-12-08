@@ -72,6 +72,14 @@
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
+    "ilovemyjob": {
+      "commit": "0743cf32bc14fc03abaed33d75ec350edec510bf",
+      "computedHash": "1f7281a77b33d9fe6bf8e8eb520b5922bacb41b258b0343ae2b176af16087dd4",
+      "installMode": "copy",
+      "skillPath": "clanker/.config/clanker/skills/ilovemyjob/SKILL.md",
+      "source": "sidm273/dotfiles",
+      "sourceType": "github"
+    },
     "jupyter-to-marimo": {
       "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
       "computedHash": "73fc4a1de453b2afb343fcc514b16bd371d050ef5715406ee263a2290c8fd353",
