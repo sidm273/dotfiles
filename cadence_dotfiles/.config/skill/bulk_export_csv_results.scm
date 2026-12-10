@@ -30,12 +30,12 @@
         ; ( assert ( hists_to_export "No matching history %s found within %s" hists all_histories ) )
       )
 
-      ( not( and( hists list_histories_mode ) )
+      ( not( and( listp(hists) list_histories_mode ) )
         ( printf "Info: No specific histories provided, exporting all histories\n" )
         ( setq hists_to_export all_histories )
         )
     )
-    (when hists_to_export
+    (when listp(hists_to_export)
     ( printf "Info: Exporting CSV files\n" )
     ( foreach _hist hists_to_export
       ( printf "Info: History Name: %s\n" _hist )
