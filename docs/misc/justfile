@@ -9,7 +9,7 @@ user-dirs:
     mkdir "$HOME/Desktop"
     mkdir --parents "$HOME/downloads/public"
     mkdir --parents "$HOME/downloads/templates"
-    cp settings/user-dirs.dirs "$XDG_CONFIG_HOME/user-dirs.dirs"
+    cp --force settings/user-dirs.dirs "$XDG_CONFIG_HOME/user-dirs.dirs"
 
 # Use custom theme for bat.
 bat:
@@ -19,6 +19,7 @@ comp_dir := "~/dotfiles/fish/.config/fish/completions"
 
 # Generate shell completions for various tools.
 completions: && lnko_fish
+    mkdir --parents {{ comp_dir }}
     bat --completion fish > {{ comp_dir }}/bat.fish
     delta --generate-completion fish > {{ comp_dir }}/delta.fish
     fd --gen-completions fish > {{ comp_dir }}/fd.fish
