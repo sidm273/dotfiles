@@ -1,7 +1,3 @@
-# Notes
-# 1. all relative file paths resolve in crushrc's working directory.
-# 2. This is just bash.
-
 if [[ -f .env ]]; then
     set -a
     source .env
@@ -18,7 +14,7 @@ else
     # Custom settings loaded in sandbox
     source_if zid_ecorp.sh
     # optional path where setting can exist.
-    source_if $ZID_ECORP/crush/zid_ecorp.sh
+    source_if "$ZID_ECORP/crush/zid_ecorp.sh"
     option default-providers false
     option metrics false
 fi
@@ -42,5 +38,14 @@ mcp add polars-mcp \
 option attribution-trailer-style assisted-by
 option attribution-generated-with true
 ### Tool permissions ###
+# allowing certain read-only tools.
 permissions allow view ls grep glob
+permissions allow lsp_symbols lsp_definition lsp_references lsp_call_hierarchy lsp_diagnostics
+
+# Notes
+# 1. all relative file paths resolve in crushrc's working directory.
+# Even within any sourced scripts the path still resolves
+# to crushrc's working directory!
+# 2. This is just bash.
+
 # vim: set ft=bash: syntax=bash:
