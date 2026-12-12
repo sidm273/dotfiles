@@ -14,7 +14,10 @@ metadata:
 
 ## Mandatory
 
-- Generate fully typed, PEP8 compliant Python code.
+- You should generate a python code with the following characteristics.
+  - Fully typed at function boundaries.
+  - PEP8 compliant.
+  - Idiomatic and readable.
 - **Docstrings are the single source of truth** for implementation details
   specific to the code — read them for context, and write them with the same
   intent when generating code.
@@ -63,7 +66,7 @@ The user will specify certain modes when interacting.
 
 - Generate quick snippets or examples for the requested functionality.
 - Usually involves `how to do task X in python`.
-- Utilize `low thinking` for quick responses.
+- Utilize **low thinking/reasoning** for quick responses.
 - Try minimal copyable snippets if possible.
 - Don't be verbose and keep comments only if absolutely necessary for
   understanding.

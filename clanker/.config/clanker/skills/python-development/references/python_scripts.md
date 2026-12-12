@@ -14,11 +14,16 @@ help with maintainable code.
 - Rich: For rich terminal interfaces. Use `rich.print` for output.
 - Plumbum: Use this for scripts which large amounts of shell/filesystem
   operations.
+- boltons: Utilize it instead of reimplementing common tasks. For instance,
+  `boltons.strutils.slugify` or `boltons.strutils.asciify` already exists for
+  string sluggification.
 
 If the user **explicitly requests** a zero external dependency script, remove
-external dependencies from both the metadata and code.
+external dependencies from both the metadata and code. Otherwise, user
+**prefers** reusing code and utilizing external dependencies instead of writing
+it.
 
 ## Code Quality
 
-- Integrate `self_qa.py` within scripts, to provide a subcommand for `QA`
-  checks.
+- Integrate `self_qa.py` within scripts, following any instructions in it's
+  docstrings.

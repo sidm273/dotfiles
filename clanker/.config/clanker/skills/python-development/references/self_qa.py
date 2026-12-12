@@ -5,10 +5,12 @@
 #   "cyclopts",
 # ]
 # ///
-"""Simple example script for self QA.
+"""
+Simple example script for self QA.
 
-Include this in standalone python scripts to self contain commands for code quality,
-format, lint etc.
+Include this in standalone python scripts to self contain QA checks if
+requested. When include register these commands under the main app's ``qa``
+subcommand, instead of combining them in a single function.
 """
 
 import subprocess
@@ -19,34 +21,60 @@ qa = App(name="qa")
 
 
 @qa.command
-def lint():
+def lint() -> None:
+    """Check formatting, lint rules, and types for this script."""
     subprocess.run(["uvx", "ruff", "format", "--check", __file__], check=True)
     subprocess.run(["uvx", "ruff", "check", __file__], check=True)
     typecheck()
 
 
 @qa.command
-def format():
+def format() -> None:
+    """Format this script with Ruff."""
     subprocess.run(["uvx", "ruff", "format", __file__], check=True)
 
 
 @qa.command
-def typecheck():
-    subprocess.run(["uvx", "ty", "check", __file__], check=True)
+def docstr_format() -> None:
+    """Format docstrings script with ``format-docstring``."""
+    result = subprocess.run(
+        ["uvx", "format-docstring", "--docstring-style", "numpy", __file__],
+        check=False,
+    )
+    if result.returncode not in (0, 1):
+        result.check_returncode()
 
 
 @qa.command
-def complexity_lint():
+def typecheck() -> None:
+    """Check this script's types using its inline dependencies."""
+    subprocess.run(
+        [
+            "uvx",
+            "ty",
+            "check",
+            "--config",
+            'project-manager.script="uv"',
+            __file__,
+        ],
+        check=True,
+    )
+
+
+@qa.command
+def complexity_lint() -> None:
+    """Check this script's cognitive complexity and suggest refactors."""
     subprocess.run(
         ["uvx", "complexipy", "--suggest-refactors", __file__], check=True
     )
 
 
 @qa.command()
-def doctest():
+def doctest() -> None:
+    """Run this script's doctests and exit nonzero on failure."""
     import doctest
 
-    doctest.testmod()
+    raise SystemExit(bool(doctest.testmod().failed))
 
 
 if __name__ == "__main__":
