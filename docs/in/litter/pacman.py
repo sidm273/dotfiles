@@ -167,5 +167,3 @@ app.command(qa)
 
 if __name__ == "__main__":
     app()
-
-# @AGENT TODO: Also add a subcommand for this `mv zola /usr/local/bin/`

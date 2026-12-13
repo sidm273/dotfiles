@@ -19,7 +19,7 @@ run = "cd $ZID_DOT"
 desc = "cd to $ZID_DOT"
 for = "unix"
 
-[[mgr.prepend_keymap]]  # TODO: Testing
+[[mgr.prepend_keymap]]
 on = ["g", "d"]
 run = "cd %ZID_DOT%"
 desc = "cd to $ZID_DOT"
@@ -31,7 +31,7 @@ run = "cd $ZID_ECORP"
 desc = "cd to $ZID_ECORP"
 for = "unix"
 
-[[mgr.prepend_keymap]]  # TODO: Testing
+[[mgr.prepend_keymap]]
 on = ["g", "e"]
 run = "cd %ZID_ECORP%"
 desc = "cd to $ZID_ECORP"
