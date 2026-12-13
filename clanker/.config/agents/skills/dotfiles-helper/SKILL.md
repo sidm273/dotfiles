@@ -40,7 +40,7 @@ compatibility: Requires just, either stow/lnko/symlink farm manager in user's `P
 
 This repo is structured to be used with a symlink farm manager.
 
-- Agent skills: `clanker/.config/clanker/skills/`.
+- Agent skills: `clanker/.config/agents/skills/`.
 - `docs/misc/scripts`: One off scripts.
 - Personal project repositories exist in `gh_repos` if it exists as a symlink.
 

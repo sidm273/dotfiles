@@ -14,7 +14,7 @@ A `$HOME` away from home.
 ## Detailed instructions
 
 All the instructions for humans and clankers are made available in
-`clanker/.config/clanker/skills/dotfiles-helper/SKILL.md`. If set appropriately,
+`clanker/.config/agents/skills/dotfiles-helper/SKILL.md`. If set appropriately,
 it should be autoloaded.
 
 ## Setup Notes
