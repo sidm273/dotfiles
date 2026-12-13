@@ -17,26 +17,26 @@
       "sourceType": "github"
     },
     "ast-grep": {
-      "commit": "0613dc7f82bbfb3b557380b54726b92f73358460",
-      "computedHash": "66228b33a8e8327e2f3eeef8b7c9135bfd0e9ed11990529b0f1cef4d8fc7bf55",
+      "commit": "eeaf83b410a230308f611dccdb8c701c1c667e20",
+      "computedHash": "f6bea30f83c01f1108a435d113c6c5bcd56d0cc95b7175721942acdadeafda78",
       "installMode": "copy",
       "skillPath": "ast-grep/skills/ast-grep/SKILL.md",
       "source": "ast-grep/agent-skill",
       "sourceType": "github"
     },
     "ast-grep-outline": {
-      "commit": "0613dc7f82bbfb3b557380b54726b92f73358460",
-      "computedHash": "240558dce6653c89adda273a3de85337fcd50e9408fb48880f85908b49ffbc32",
+      "commit": "eeaf83b410a230308f611dccdb8c701c1c667e20",
+      "computedHash": "6700c78b20b08bc4da3907b02cf16b72ed8e14789751720747a368f3bfef359f",
       "installMode": "copy",
-      "skillPath": "ast-grep/skills/outline/SKILL.md",
+      "skillPath": "ast-grep/skills/ast-grep-outline/SKILL.md",
       "source": "ast-grep/agent-skill",
       "sourceType": "github"
     },
     "dotfiles-helper": {
-      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
-      "computedHash": "cf8ee291898dc4e5b6941926357acb9dff55c0fb34648fc9a95c69db6cb4de4d",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
+      "computedHash": "625077be885bf62a68e94aba809890d3772dea063cbe3686eece5b2b7c8855f1",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/dotfiles-helper/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/dotfiles-helper/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
@@ -49,10 +49,10 @@
       "sourceType": "github"
     },
     "fish-scripting": {
-      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
       "computedHash": "14fd447d8ea03607c72c5678f16e3e29e896a2dd420dfddd5e721b2889a6ea38",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/fish-scripting/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/fish-scripting/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
@@ -65,18 +65,18 @@
       "sourceUrl": "https://posit-dev.github.io/great-tables/skill.md"
     },
     "grilling": {
-      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
       "computedHash": "5608a6cbbf145a997038ac91b7473dce184ad005777e6f9141e8bbe074f297dc",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/grilling/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/grilling/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
     "ilovemyjob": {
-      "commit": "0743cf32bc14fc03abaed33d75ec350edec510bf",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
       "computedHash": "1f7281a77b33d9fe6bf8e8eb520b5922bacb41b258b0343ae2b176af16087dd4",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/ilovemyjob/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/ilovemyjob/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
@@ -121,26 +121,26 @@
       "sourceType": "github"
     },
     "nvim-scripting": {
-      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
       "computedHash": "2906bd83f6c875befa17bd048052c325f249682132aa993e9a13d4e3d4c5f632",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/nvim-scripting/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/nvim-scripting/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
     "polars": {
-      "commit": "7d58a5df7829aa784d4ebb3fa9360aadc95ca0db",
-      "computedHash": "8289ec4cd5dc98f2efb4674e22e93f62dfebaa5e3f2d814f8533ec7b112013ee",
+      "commit": "2a54e745c96793b10e4db3031af868a507b72d7c",
+      "computedHash": "9d763798fa0e0cf14a9855538c5055ba210cd500787622a787abd4b646117c2d",
       "installMode": "copy",
       "skillPath": "skills/polars/SKILL.md",
       "source": "polars-inc/skills",
       "sourceType": "github"
     },
     "ponytail": {
-      "commit": "c11e9f05e34114f5b3bded21fcdee3fcc7c89afc",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
       "computedHash": "b0cbd1f1e0b957030c3a5943ba2dd3e1a0e6bd56efd065727932751722e9149d",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/ponytail/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/ponytail/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
@@ -153,18 +153,18 @@
       "sourceType": "github"
     },
     "pyparsing": {
-      "commit": "b1d93a385f6bc3d316a84fca63eba0bf873f1d50",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
       "computedHash": "f92455f8ee40ae6fe6253825f0886417064f59d7cf1bb83873a6db15f81ffc07",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/pyparsing/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/pyparsing/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
     "python-development": {
-      "commit": "756d61f129d535e89aee6439fab4b3d22d2c4327",
-      "computedHash": "a5314cdfeac9e089eb3608964b3a7fc1cd9b0f7862721b185c0a4b6af312014f",
+      "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
+      "computedHash": "85b88e988a94887a4035d40e59c2f535d4408a4ded76cc78d6115c5f455687a9",
       "installMode": "copy",
-      "skillPath": "clanker/.config/clanker/skills/python-development/SKILL.md",
+      "skillPath": "clanker/.config/agents/skills/python-development/SKILL.md",
       "source": "sidm273/dotfiles",
       "sourceType": "github"
     },
