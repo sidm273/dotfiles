@@ -20,8 +20,13 @@ help with maintainable code.
 
 If the user **explicitly requests** a zero external dependency script, remove
 external dependencies from both the metadata and code. Otherwise, user
-**prefers** reusing code and utilizing external dependencies instead of writing
-it.
+**prefers** reusing code and **utilizing external dependencies** instead of
+writing it.
+
+These external dependencies have handled a lot more edge cases and have
+exhaustive testing than you can ever write, so **if your implementation is
+re-inventing any of the features/edge case handling**, they potentially have
+been implemented in the above libraries **STOP!!! and evaluate.**
 
 ## Code Quality
 

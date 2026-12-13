@@ -8,9 +8,10 @@
 """
 Simple example script for self QA.
 
-Include this in standalone python scripts to self contain QA checks if
-requested. When include register these commands under the main app's ``qa``
-subcommand, instead of combining them in a single function.
+Include this in standalone python scripts **verbatim** to self contain QA
+checks if requested. When included, the only change you can make is to register
+these commands under the main app's ``qa`` subcommand, instead of combining
+them in a single function.
 """
 
 import subprocess
