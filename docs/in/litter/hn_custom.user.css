@@ -1,0 +1,595 @@
+/* ==UserStyle==
+@name           Dracula for Hacker News
+@namespace      github.com/dracula/hacker-news
+@version        1.2.0
+@description    Responsive Hacker News theme using the Dracula palette
+@license        MIT
+==/UserStyle== */
+
+/* Modified by:
+* ChatGPT-6.3-Astra (High)
+* TODO: Human Verification: PENDING :FIXME
+*/
+@-moz-document domain("news.ycombinator.com") {
+  /* Vendored from dracula.css so the userstyle works standalone. */
+  :root {
+    /* Dracula core colors */
+    --background: #282a36;
+    --background-dark: #21222c;
+    --current-line: #6272a4;
+    --selection: #44475a;
+    --foreground: #f8f8f2;
+    --comment: #6272a4;
+    --red: #ff5555;
+    --orange: #ffb86c;
+    --yellow: #f1fa8c;
+    --green: #50fa7b;
+    --cyan: #8be9fd;
+    --purple: #bd93f9;
+    --pink: #ff79c6;
+
+    /* Dracula UI specific colors */
+    --ui-floating-interactive: #343746;
+    --ui-bg-lighter: #424450;
+    --ui-bg-light: #343746;
+    --ui-bg-dark: #21222c;
+    --ui-bg-darker: #191a21;
+
+    /* Functional colors */
+    --func-red: #de5735;
+    --func-orange: #a39514;
+    --func-green: #089108;
+    --func-cyan: #0081d6;
+    --func-purple: #815cd6;
+  }
+
+  :root {
+    --heading: var(--purple);
+    --link: var(--pink);
+    --url: var(--cyan);
+    --visited: var(--purple);
+    --rule: var(--comment);
+
+    /* The raw comment token is too dark for small text. */
+    --muted: color-mix(in srgb, var(--foreground) 45%, var(--comment));
+    --control: var(--ui-floating-interactive);
+    --focus: var(--yellow);
+
+    color-scheme: dark;
+    accent-color: var(--purple);
+    background: var(--background);
+  }
+
+  ::selection {
+    color: var(--foreground);
+    background: var(--selection);
+  }
+
+  /* Layout */
+  body {
+    box-sizing: border-box;
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 1rem clamp(0.5rem, 2vw, 1.25rem) 3rem;
+    font:
+      1rem/1.5 system-ui,
+      sans-serif;
+    color: var(--foreground);
+    background: var(--background);
+    overflow-wrap: anywhere;
+  }
+
+  #hnmain {
+    width: 100%;
+    min-width: 0;
+    background: var(--background);
+  }
+
+  table,
+  td,
+  .default,
+  .admin,
+  .admin td,
+  .title,
+  .comment {
+    font: inherit;
+    color: inherit;
+  }
+
+  .title,
+  .comment {
+    max-width: none;
+    overflow: visible;
+  }
+
+  .subtext,
+  .subtext td,
+  .comhead,
+  .yclinks,
+  .reply font,
+  a font[size="-2"] {
+    font:
+      0.875rem/1.6 system-ui,
+      sans-serif;
+    color: var(--muted);
+  }
+
+  /* Links */
+  a:link,
+  .hnmore a:link,
+  .comment a:link,
+  .toptext a:link {
+    color: var(--link);
+  }
+
+  a:visited,
+  .comment a:visited,
+  .toptext a:visited {
+    color: var(--visited);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  /* Masthead and footer */
+  #hnmain td[bgcolor]:empty,
+  hr {
+    background-color: var(--rule);
+    border: 0;
+    height: 1px;
+  }
+
+  #hnmain > tbody > tr:first-child > td[bgcolor] {
+    background: var(--ui-bg-light);
+    border-radius: 0.5rem;
+    padding: 0.375rem;
+  }
+
+  tr:has(> td > .pagetop > .hnname) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.6rem;
+    font-size: 0;
+  }
+
+  td:has(> .pagetop > .hnname),
+  span.pagetop:has(> .hnname) {
+    display: contents;
+    font-size: 0;
+  }
+
+  span.pagetop,
+  .pagetop a,
+  .pagetop font {
+    margin: 0;
+    color: var(--muted);
+    font:
+      0.9rem/1.5 system-ui,
+      sans-serif;
+  }
+
+  td:has(> .pagetop):last-child {
+    margin-left: auto;
+  }
+
+  .pagetop a:any-link {
+    display: inline-block;
+    padding-block: 0.4rem;
+    color: var(--foreground);
+  }
+
+  .hnname a:any-link,
+  :is(h1, h2, h3, h4, h5, h6) {
+    font-weight: 700;
+    color: var(--heading);
+  }
+
+  .hnname a:any-link {
+    font-size: 1.125rem;
+    margin-inline: 0.4rem;
+  }
+
+  .topsel a:any-link,
+  .pagetop font {
+    color: var(--green);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  /* Dracula-colored HN logo */
+  td:has(> a > img[src^="y18"]) {
+    min-width: 1.625rem;
+  }
+
+  a:has(> img[src^="y18"]) {
+    display: grid;
+    place-items: center;
+    width: 1.625rem;
+    height: 1.625rem;
+    border-radius: 0.25rem;
+    background: var(--orange);
+    color: var(--background-dark);
+    font: bold 1.125rem/1 sans-serif;
+  }
+
+  a:has(> img[src^="y18"])::before {
+    content: "Y";
+  }
+
+  img[src^="y18"] {
+    display: none !important;
+  }
+
+  /* Stories and discussion metadata */
+  .rank {
+    color: var(--cyan);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .titleline > a,
+  .storylink {
+    font-weight: 600;
+  }
+
+  .titleline > a:link,
+  .title .storylink:link {
+    color: var(--foreground);
+  }
+
+  .fatitem .titleline > a {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--heading);
+  }
+
+  .subtext a:any-link,
+  .comhead a:any-link {
+    color: var(--muted);
+  }
+
+  .sitebit {
+    display: inline-block;
+    max-width: 100%;
+    margin-left: 0.25em;
+  }
+
+  .sitebit a:any-link,
+  :is(.commtext, .toptext) a:where([rel~="nofollow"]):link {
+    color: var(--url);
+  }
+
+  .subline > a[href^="item?"],
+  .comhead a.togg,
+  .reply a:any-link {
+    color: var(--link);
+  }
+
+  .comhead a[href^="user?"],
+  .subtext a[href^="user?"] {
+    color: var(--purple);
+  }
+
+  /* New accounts */
+  a[href^="user?"][style*="3c963c" i],
+  font[color="#3c963c" i] {
+    color: var(--green) !important;
+  }
+
+  .votelinks font[color] {
+    color: var(--orange);
+  }
+
+  .score {
+    color: var(--orange);
+  }
+
+  .submission + tr .subtext {
+    padding-bottom: 0.625rem;
+  }
+
+  /* Voting */
+  .votelinks a:where(:not(.noshow)) {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    min-height: 1.5rem;
+    margin: 0;
+    border-radius: 0.25rem;
+  }
+
+  .votelinks .votearrow {
+    width: 0.875rem;
+    height: 0.625rem;
+    margin: 0;
+    background: var(--green);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    transform: none;
+  }
+
+  .votelinks .votearrow.rotate180 {
+    background: var(--red);
+    transform: rotate(180deg);
+  }
+
+  /* Comments and vote-based fading */
+  .c00,
+  .commtext {
+    color: var(--foreground);
+  }
+
+  :is(.c5a, .c73, .c82, .c88) {
+    color: color-mix(in srgb, var(--foreground) 70%, var(--comment));
+  }
+
+  :is(.c9c, .cae, .cbe, .cce, .cdd) {
+    color: var(--muted);
+  }
+
+  .comtr > td {
+    padding-block: 0.5rem;
+  }
+
+  .default > div:has(> .comhead) {
+    margin: 0 0 0.25rem !important;
+  }
+
+  .default > div:has(> .comhead) + br {
+    display: none;
+  }
+
+  /* Adaptive comment indentation */
+  .ind img {
+    max-width: min(16vw, 9rem);
+  }
+
+  @supports (width: calc(attr(indent type(<number>)) * 1px)) {
+    .ind[indent] {
+      width: min(
+        16vw,
+        9rem,
+        calc(attr(indent type(<number>)) * clamp(0.5rem, 2vw, 1.25rem))
+      );
+    }
+
+    .ind[indent] img {
+      display: none;
+    }
+  }
+
+  table.comment-tree .comment a {
+    display: inline;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .default p,
+  .toptext p {
+    margin: 0.6em 0 0;
+  }
+
+  /* Dracula markup conventions */
+  :is(.comment, .toptext) :is(b, strong) {
+    color: var(--orange);
+  }
+
+  :is(.comment, .toptext) :is(i, em, blockquote) {
+    font-style: italic;
+    color: var(--yellow);
+  }
+
+  code {
+    color: var(--green);
+  }
+
+  pre {
+    padding: 0.75rem;
+    background: var(--ui-bg-dark);
+    border-radius: 0.375rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  pre,
+  pre code {
+    color: var(--orange);
+  }
+
+  /* Form controls */
+  form td:first-child {
+    overflow-wrap: normal;
+  }
+
+  input,
+  textarea,
+  select,
+  button,
+  input[readonly] {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--rule);
+    border-radius: 0.375rem;
+    background: var(--control);
+    color: var(--foreground);
+    font:
+      1rem/1.5 system-ui,
+      sans-serif;
+  }
+
+  textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    resize: vertical;
+    font-family: monospace;
+  }
+
+  /* Expandable native comment and submission editor */
+  textarea[name="text"] {
+    min-height: 16rem;
+    min-height: clamp(16rem, 36svh, 26rem);
+    font-size: max(1rem, 16px);
+    padding: 0.75rem;
+  }
+
+  form:is(:focus-within, :active) textarea[name="text"] {
+    min-height: clamp(20rem, 55svh, 40rem);
+  }
+
+  button,
+  input[type="submit"],
+  input[type="button"] {
+    background: var(--purple);
+    color: var(--background-dark);
+    font:
+      600 1rem/1.5 system-ui,
+      sans-serif;
+    padding-inline: 1rem;
+    border-color: transparent;
+    cursor: pointer;
+  }
+
+  /* Interactive states */
+  body a:any-link:is(:hover, :focus-visible) {
+    color: var(--focus);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  a:has(> img[src^="y18"]):is(:hover, :focus-visible) {
+    background: var(--focus);
+    color: var(--background-dark);
+    text-decoration: none;
+  }
+
+  .votelinks a:hover {
+    background: var(--selection);
+  }
+
+  :is(button, input[type="submit"], input[type="button"]):hover {
+    background: var(--pink);
+  }
+
+  /* Mobile layout */
+  @media (max-width: 48rem) {
+    body {
+      padding-top: 0.5rem;
+    }
+
+    tr:has(> td > .pagetop > .hnname) {
+      column-gap: 0;
+      justify-content: space-between;
+    }
+
+    .pagetop > :not(.hnname) {
+      order: 2;
+    }
+
+    tr:has(> td > .pagetop > .hnname)::after {
+      content: "";
+      order: 1;
+      flex-basis: 100%;
+    }
+
+    .pagetop a {
+      font-size: clamp(0.8125rem, 4vw, 0.9rem);
+      padding-inline: 0.075rem;
+    }
+
+    .pagetop font {
+      flex-basis: 100%;
+    }
+
+    .subtext {
+      font-size: 0.8125rem;
+      text-wrap: pretty;
+    }
+
+    .subtext a,
+    .comhead a,
+    .reply a,
+    .yclinks a {
+      display: inline-block;
+      line-height: 1.85;
+    }
+
+    form td input:not([type]),
+    form td input[type="text"],
+    form td input[type="password"],
+    select {
+      width: 100%;
+    }
+  }
+
+  /* Touch controls, including landscape phones */
+  @media (max-width: 48rem), (pointer: coarse) {
+    :root {
+      --tap-size: 44px;
+    }
+
+    /* Reclaim the empty vote column for the comment editor. */
+    .fatitem td[colspan="2"] + td > form[action="comment"] {
+      margin-inline-start: calc(-1 * var(--tap-size));
+    }
+
+    .votelinks a {
+      width: var(--tap-size);
+      min-height: var(--tap-size);
+    }
+
+    .submission .votelinks a {
+      margin-block-end: -1rem;
+    }
+
+    .votelinks .votearrow {
+      width: 1rem;
+      height: 0.75rem;
+    }
+
+    /* Remove literal pipe separators. */
+    .comhead .navs {
+      display: block;
+      font-size: 0;
+    }
+
+    /* Root, parent, previous, next, collapse and reply */
+    .navs > a:not(.noshow),
+    .comment .reply a:not(.noshow) {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      min-width: var(--tap-size);
+      min-height: var(--tap-size);
+      padding-inline: 0.45rem;
+      margin: 0.125rem 0.25rem 0.125rem 0;
+      font-size: 0.9375rem;
+      line-height: 1.25;
+      vertical-align: middle;
+    }
+
+    .navs > a:where(:any-link) {
+      background: var(--control);
+      border-radius: 0.375rem;
+    }
+
+    .navs > a:any-link:where(:not(.togg)) {
+      color: var(--foreground);
+    }
+
+    .navs > a:active {
+      background: var(--selection);
+    }
+
+    .navs .onstory a {
+      display: block;
+      font-size: 0.875rem;
+      margin-block: 0.25rem;
+    }
+  }
+}
