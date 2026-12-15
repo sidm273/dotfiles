@@ -57,12 +57,11 @@
       "sourceType": "github"
     },
     "great-tables": {
-      "computedHash": "fc8d932659c6a99f9de4eed22f2828214484019ba6a8b2db58f8940ac596d3f6",
-      "installMode": "copy",
-      "skillPath": "SKILL.md",
-      "source": "https://posit-dev.github.io/great-tables/skill.md",
-      "sourceType": "download",
-      "sourceUrl": "https://posit-dev.github.io/great-tables/skill.md"
+      "commit": "ea70a7ae1d0c45aa9c411b4c0bf9e78a095b3049",
+      "computedHash": "4d7dd52a5186dc79d69fcc3873123d0f6a3f330f1e4b51b66181bb73c29f133d",
+      "skillPath": "skills/great-tables/SKILL.md",
+      "source": "posit-dev/great-tables",
+      "sourceType": "github"
     },
     "grilling": {
       "commit": "cc4b95993fc70d947b11bb46ed89f5a7d6e6f09c",
