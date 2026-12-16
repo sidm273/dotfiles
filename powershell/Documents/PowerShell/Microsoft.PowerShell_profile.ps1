@@ -2,11 +2,11 @@
 # Created/Changed using: ChatGPT Sol 6.1
 # HUMAN VERIFICATION: LGTM.
 ################
-Set-Alias du dust
-Set-Alias vi nvim
-Set-Alias vim nvim
-Set-Alias n nvim
-Set-Alias j just
+function du { dust }
+function vi { nvim }
+function vim { nvim }
+function n { nvim }
+function j { just }
 
 . "$PSScriptRoot/yazi.ps1"
 
